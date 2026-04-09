@@ -53,5 +53,4 @@ JavaGame/
     └── GamePanel.java    # Game logic, rendering, input handling
 ```
 
-## 👩‍💻 Developed by
-Saanjal Bhende
+
